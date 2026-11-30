@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+h2 {
+    color: #164e63;
+}
+
+#scoretable {
+    width: 100%;
+    border: 2px solid black;
+}
+
+#scoretable th,
+#scoretable td {
+    border : 2px solid black;
+    padding: 8px;
+    font: size 18px;
+}
+
+#scoretable th {
+    text-align: center;
+    font-weight: bold;
+}
+
+.score-cell {
+    cursor: pointer;
+}
+
+.score-cell:hover{
+    background-color: #f0f0f0;
+}
+
+.score-input {
+    width: 100%;
+    min-width: 60px;
+}
